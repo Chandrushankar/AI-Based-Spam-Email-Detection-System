@@ -1,0 +1,12 @@
+Flask
+Flask-SQLAlchemy
+werkzeug
+scikit-learn
+pandas
+numpy
+joblib
+nltk
+requests
+python-dotenv
+flask-talisman
+gunicorn

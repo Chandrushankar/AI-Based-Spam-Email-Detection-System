@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  web:
+    build: .
+    ports:
+      - "5000:5000"
+    env_file:
+      - .env
+    volumes:
+      - ./users.db:/app/users.db
+      - ./spam_model.pkl:/app/spam_model.pkl
+      - ./vectorizer.pkl:/app/vectorizer.pkl
+    restart: always
